@@ -11,3 +11,7 @@
 **Будет выглядеть примерно так:**<br>
 `<canvas class="my_photo"></canvas>`<br>
 `<img class="my_photo" src="image.webp" style="display:none">`
+
+**Установка:**<br>
+Достаточно просто подключить webp.js на странице<br>
+`<script src="webp.js"></script>`
