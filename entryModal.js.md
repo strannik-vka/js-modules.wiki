@@ -19,8 +19,8 @@
 **Пример:**<br>
 **1: Список материалов**<br>
 `<div class="items">`<br>
-    `<div class="item" name-photo="1"></div>`<br>
-    `<div class="item" name-photo="2"></div>`<br>
+    `<div class="item" name-open="1"></div>`<br>
+    `<div class="item" name-open="2"></div>`<br>
     `...`<br>
 `</div>`<br>
 
